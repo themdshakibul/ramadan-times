@@ -74,7 +74,7 @@ export default function Footer({ lang }: FooterProps) {
             textDecoration: "none",
           }}
         >
-          Shakibul
+         Md Shakibul Islam 
         </a>
       </p>
 
